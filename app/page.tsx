@@ -1,3 +1,4 @@
+'use client';
 export default function MarketSizingDashboard() {
   const filters = {
     product: "Solar Glass",
