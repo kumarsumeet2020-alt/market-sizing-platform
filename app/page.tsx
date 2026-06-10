@@ -131,6 +131,12 @@ export default function MarketSizingDashboard() {
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">
+                <Link
+                  href="/steel"
+                  className="rounded-full border bg-slate-900 px-3 py-1 text-xs font-medium text-white shadow-sm hover:bg-slate-700"
+                >
+                  Steel Price Lab →
+                </Link>
                 <Badge label="Mock Data" />
                 <Badge label="TypeScript UI" />
                 <Badge label="Recharts" />
@@ -304,6 +310,7 @@ export default function MarketSizingDashboard() {
 }
 
 import * as React from "react";
+import Link from "next/link";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
